@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Dashboard | GlobalTrade</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+        <h3>Seller Panel</h3>
+        <a href="seller-dashboard.html" class="active">Dashboard</a>
+        <a href="add-product.html">Add Product</a>
+        <a href="manage-products.html">Manage Products</a>
+        <a href="enquiry-inbox.html">Enquiry Inbox</a>
+        <a href="export-request.html">Export Requests</a>
+        <a href="order-management.html">Order Management</a>
+        <a href="supplier-profile.html">Company Profile</a>
+    </aside>
+
+    <section class="dashboard-main">
+
+        <div class="dashboard-heading">
+            <div>
+                <h1>Seller Dashboard</h1>
+                <p>Manage your business and product listings.</p>
+            </div>
+            <a href="add-product.html" class="dashboard-action">+ Add Product</a>
+        </div>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <p>Total Products</p>
+                <h2 id="totalProducts">0</h2>
+                <p>Your listed products</p>
+            </div>
+
+            <div class="stat-card">
+                <p>New Enquiries</p>
+                <h2>15</h2>
+                <p>Buyer enquiries received</p>
+            </div>
+
+            <div class="stat-card">
+                <p>Active Orders</p>
+                <h2>06</h2>
+                <p>Orders in progress</p>
+            </div>
+        </div>
+
+        <div class="dashboard-panel">
+            <h2>Business Overview</h2>
+            <p>Keep your product catalogue updated to help international buyers discover your business.</p>
+            <br>
+            <a href="manage-products.html" class="dashboard-action">Manage Products</a>
+            <a href="enquiry-inbox.html" class="dashboard-action">View Enquiries</a>
+        </div>
+
+        <div class="dashboard-panel">
+            <h2>Recently Added Products</h2>
+
+            <table class="dashboard-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                    </tr>
+                </thead>
+                <tbody id="sellerRecentProducts">
+                    <tr>
+                        <td colspan="4">No products added yet.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+
+<script>
+    const sellerProducts = JSON.parse(
+        localStorage.getItem("globalTradeProducts") || "[]"
+    );
+
+    document.getElementById("totalProducts").textContent =
+        sellerProducts.length;
+
+    const recentBody = document.getElementById("sellerRecentProducts");
+
+    if (sellerProducts.length > 0) {
+        recentBody.innerHTML = "";
+
+        sellerProducts.slice(-5).reverse().forEach(product => {
+            const row = document.createElement("tr");
+
+            [product.name, product.category, "$" + product.price,
+             product.quantity].forEach(value => {
+                const cell = document.createElement("td");
+                cell.textContent = value;
+                row.appendChild(cell);
+            });
+
+            recentBody.appendChild(row);
+        });
+    }
+</script>
+
+</body>
+</html>

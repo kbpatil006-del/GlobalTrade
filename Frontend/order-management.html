@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Management | GlobalTrade</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+        <h3>Order Panel</h3>
+        <a href="buyer-dashboard.html">Buyer Dashboard</a>
+        <a href="seller-dashboard.html">Seller Dashboard</a>
+        <a href="enquiry-inbox.html">Enquiries</a>
+        <a href="order-management.html" class="active">Order Management</a>
+    </aside>
+
+    <section class="dashboard-main">
+        <div class="dashboard-heading">
+            <div>
+                <h1>Order Management</h1>
+                <p>Monitor order and shipment progress.</p>
+            </div>
+        </div>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <p>Total Orders</p>
+                <h2 id="orderCount">3</h2>
+            </div>
+            <div class="stat-card">
+                <p>In Progress</p>
+                <h2>2</h2>
+            </div>
+            <div class="stat-card">
+                <p>Delivered</p>
+                <h2>1</h2>
+            </div>
+        </div>
+
+        <div class="dashboard-panel">
+            <h2>Order List</h2>
+
+            <table class="dashboard-table">
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Product</th>
+                        <th>Buyer</th>
+                        <th>Amount</th>
+                        <th>Shipment Status</th>
+                        <th>Update</th>
+                    </tr>
+                </thead>
+                <tbody id="orderTable"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/common.js"></script>
+<script src="js/requests.js"></script>
+</body>
+</html>

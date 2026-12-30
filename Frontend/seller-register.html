@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Registration | GlobalTrade</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<section class="page-header">
+    <div class="eyebrow">GROW YOUR BUSINESS</div>
+    <h1>Seller Registration</h1>
+    <p>Showcase your products and connect with buyers.</p>
+</section>
+
+<section class="auth-page">
+    <div class="auth-container">
+        <h1>Become a Supplier</h1>
+        <p class="auth-subtitle">Create your seller account on GlobalTrade.</p>
+
+        <form class="auth-form registration-form">
+
+            <div class="form-group">
+                <label>Owner / Contact Person</label>
+                <input class="form-control" name="name" required placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label>Company Name</label>
+                <input class="form-control" name="businessName" required placeholder="Enter company name">
+            </div>
+
+            <div class="form-group">
+                <label>Business Email</label>
+                <input class="form-control" type="email" name="email" required placeholder="business@email.com">
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input class="form-control" type="tel" name="phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number">
+            </div>
+
+            <div class="form-group">
+                <label>Country</label>
+                <select class="form-control" name="country" required>
+                    <option value="">Select Country</option>
+                    <option>India</option>
+                    <option>United States</option>
+                    <option>United Kingdom</option>
+                    <option>United Arab Emirates</option>
+                    <option>Singapore</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Business Category</label>
+                <select class="form-control" name="category" required>
+                    <option value="">Select Category</option>
+                    <option>Agriculture</option>
+                    <option>Electronics</option>
+                    <option>Textiles</option>
+                    <option>Machinery</option>
+                    <option>Pharmaceuticals</option>
+                    <option>Furniture</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Business Address</label>
+                <textarea class="form-control" name="address" required placeholder="Enter business address"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <div class="password-field">
+                    <input class="form-control" type="password" id="sellerPassword" name="password" required placeholder="Create password">
+                    <button type="button" class="toggle-password" data-target="sellerPassword">Show</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Confirm Password</label>
+                <div class="password-field">
+                    <input class="form-control" type="password" id="sellerConfirmPassword" name="confirmPassword" required placeholder="Confirm password">
+                    <button type="button" class="toggle-password" data-target="sellerConfirmPassword">Show</button>
+                </div>
+            </div>
+
+            <label style="font-size:13px;">
+                <input type="checkbox" required>
+                I agree to the Terms and Conditions.
+            </label>
+
+            <button type="submit" class="auth-submit">Register as Seller</button>
+
+            <p class="auth-message" aria-live="polite"></p>
+        </form>
+
+        <div class="auth-bottom">
+            Already registered? <a href="login.html">Login</a>
+            <br><br>
+            Looking to buy? <a href="buyer-register.html">Register as Buyer</a>
+        </div>
+    </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script src="js/common.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

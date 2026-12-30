@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product | GlobalTrade</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+        <h3>Seller Panel</h3>
+        <a href="seller-dashboard.html">Dashboard</a>
+        <a href="add-product.html" class="active">Add Product</a>
+        <a href="manage-products.html">Manage Products</a>
+        <a href="enquiry-inbox.html">Enquiry Inbox</a>
+        <a href="export-request.html">Export Requests</a>
+        <a href="order-management.html">Orders</a>
+    </aside>
+
+    <section class="dashboard-main">
+
+        <div class="dashboard-heading">
+            <div>
+                <h1>Add New Product</h1>
+                <p>Enter your product information below.</p>
+            </div>
+        </div>
+
+        <div class="dashboard-panel">
+
+            <form id="productForm" class="dashboard-form">
+
+                <div>
+                    <label for="productName">Product Name *</label>
+                    <input type="text" id="productName"
+                        placeholder="Example: Organic Turmeric" required>
+                </div>
+
+                <div>
+                    <label for="productCategory">Category *</label>
+                    <select id="productCategory" required>
+                        <option value="">Select Category</option>
+                        <option value="Agriculture">Agriculture</option>
+                        <option value="Textiles">Textiles</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Machinery">Machinery</option>
+                        <option value="Medical">Medical Supplies</option>
+                        <option value="Furniture">Furniture</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="productPrice">Price (USD) *</label>
+                    <input type="number" id="productPrice"
+                        placeholder="Enter price" min="0.01" step="0.01" required>
+                </div>
+
+                <div>
+                    <label for="productQuantity">Available Quantity *</label>
+                    <input type="number" id="productQuantity"
+                        placeholder="Enter quantity" min="1" required>
+                </div>
+
+                <div>
+                    <label for="productCountry">Country of Origin *</label>
+                    <input type="text" id="productCountry"
+                        placeholder="Example: India" required>
+                </div>
+
+                <div class="full-width">
+                    <label for="productDescription">Product Description *</label>
+                    <textarea id="productDescription"
+                        placeholder="Describe your product, quality and specifications..."
+                        required></textarea>
+                </div>
+
+                <div class="full-width">
+                    <button type="submit" class="dashboard-action">
+                        Add Product
+                    </button>
+
+                    <p id="productMessage" class="dashboard-message"></p>
+                </div>
+
+            </form>
+
+        </div>
+    </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

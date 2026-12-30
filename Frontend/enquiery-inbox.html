@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Export Request | GlobalTrade</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+        <h3>Seller Panel</h3>
+        <a href="seller-dashboard.html">Dashboard</a>
+        <a href="add-product.html">Add Product</a>
+        <a href="manage-products.html">Manage Products</a>
+        <a href="export-request.html" class="active">Export Request</a>
+        <a href="enquiry-inbox.html">Enquiry Inbox</a>
+        <a href="order-management.html">Orders</a>
+    </aside>
+
+    <section class="dashboard-main">
+        <div class="dashboard-heading">
+            <div>
+                <h1>Export Request</h1>
+                <p>Submit your product export information.</p>
+            </div>
+        </div>
+
+        <div class="dashboard-panel">
+            <form id="exportForm" class="dashboard-form">
+
+                <div>
+                    <label>Product Name *</label>
+                    <input type="text" id="exportProduct" required>
+                </div>
+
+                <div>
+                    <label>Product Category *</label>
+                    <select id="exportCategory" required>
+                        <option value="">Select category</option>
+                        <option>Agriculture</option>
+                        <option>Textiles</option>
+                        <option>Electronics</option>
+                        <option>Machinery</option>
+                        <option>Medical Supplies</option>
+                        <option>Furniture</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Available Quantity *</label>
+                    <input type="number" id="exportQuantity" min="1" required>
+                </div>
+
+                <div>
+                    <label>Price Per Unit (USD) *</label>
+                    <input type="number" id="exportPrice" min="0.01"
+                        step="0.01" required>
+                </div>
+
+                <div>
+                    <label>Exporting Country *</label>
+                    <input type="text" id="exportCountry" required>
+                </div>
+
+                <div>
+                    <label>Destination Country *</label>
+                    <input type="text" id="destinationCountry" required>
+                </div>
+
+                <div class="full-width">
+                    <label>Product Details</label>
+                    <textarea id="exportDescription"
+                        placeholder="Enter product specifications and export details..."></textarea>
+                </div>
+
+                <div class="full-width">
+                    <button type="submit" class="dashboard-action">
+                        Submit Export Offer
+                    </button>
+                    <p id="exportMessage" class="dashboard-message"></p>
+                </div>
+
+            </form>
+        </div>
+    </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/common.js"></script>
+<script src="js/requests.js"></script>
+</body>
+</html>

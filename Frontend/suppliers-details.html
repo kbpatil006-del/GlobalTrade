@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supplier Profile | GlobalTrade</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<section class="photo-hero hero-suppliers">
+    <div>
+        <div class="eyebrow">SUPPLIER INFORMATION</div>
+        <h1 id="supplierName">Sunrise Global Exports</h1>
+        <p id="supplierIndustry">Agriculture Supplier · India</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="grid-2">
+        <div class="card">
+            <div class="eyebrow">COMPANY OVERVIEW</div>
+            <h2 id="companyHeading">Sunrise Global Exports</h2>
+            <p style="margin-top:15px;color:var(--muted);">
+                This is a sample supplier profile for the GlobalTrade project.
+                In the completed system, this information will come from the
+                registered seller's MongoDB record.
+            </p>
+
+            <div class="info-list">
+                <div><strong>Business Type:</strong> Export Supplier</div>
+                <div><strong>Country:</strong> India</div>
+                <div><strong>Industry:</strong> <span id="industryValue">Agriculture</span></div>
+                <div><strong>Marketplace:</strong> GlobalTrade</div>
+            </div>
+        </div>
+
+        <div>
+            <img class="product-photo"
+                 src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=85"
+                 alt="Supplier warehouse">
+            <div class="card" style="margin-top:18px;">
+                <h3>Interested in this supplier?</h3>
+                <p style="margin:10px 0 18px;color:var(--muted);">
+                    Send a business enquiry to discuss your requirements.
+                </p>
+                <a href="import-request.html" class="btn">Send Enquiry</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="js/common.js"></script>
+<script>
+const suppliers = {
+    sunrise: {
+        name: "Sunrise Global Exports",
+        industry: "Agriculture Supplier · India",
+        category: "Agriculture"
+    },
+    techworld: {
+        name: "TechWorld Components",
+        industry: "Electronics Supplier · India",
+        category: "Electronics"
+    },
+    textile: {
+        name: "Global Textile House",
+        industry: "Textile Supplier · India",
+        category: "Textiles"
+    }
+};
+
+const supplierId = new URLSearchParams(window.location.search).get("id");
+const supplier = suppliers[supplierId];
+
+if (supplier) {
+    document.getElementById("supplierName").textContent = supplier.name;
+    document.getElementById("companyHeading").textContent = supplier.name;
+    document.getElementById("supplierIndustry").textContent = supplier.industry;
+    document.getElementById("industryValue").textContent = supplier.category;
+}
+</script>
+</body>
+</html>

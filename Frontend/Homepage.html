@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GlobalTrade | Global B2B Marketplace</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .hero {
+            background: linear-gradient(115deg, #102a43, #075b78);
+            padding: 90px 7%;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 720px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #d5e4ed;
+            margin-bottom: 25px;
+        }
+
+        .search-box {
+            background: white;
+            display: flex;
+            padding: 6px;
+            border-radius: 7px;
+            max-width: 620px;
+            margin-bottom: 25px;
+        }
+
+        .search-box input {
+            flex: 1;
+            min-width: 0;
+            padding: 13px;
+            border: none;
+            outline: none;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            background: white;
+            padding: 30px 7%;
+            text-align: center;
+            gap: 20px;
+        }
+
+        .stats h2 {
+            color: var(--cyan);
+            font-size: 29px;
+        }
+
+        .category-icon {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .category-card, .product-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            transition: 0.3s;
+        }
+
+        .category-card:hover, .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .product-image {
+            background: var(--cyan-light);
+            text-align: center;
+            padding: 35px;
+            font-size: 55px;
+            border-radius: 7px;
+            margin-bottom: 17px;
+        }
+
+        .product-card h3 {
+            margin: 9px 0;
+        }
+
+        .product-card p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .product-bottom {
+            margin-top: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .supplier-banner {
+            background: var(--navy);
+            color: white;
+            padding: 55px 7%;
+            text-align: center;
+        }
+
+        @media(max-width: 650px) {
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="topbar">
+        <span>Welcome to GlobalTrade B2B Marketplace</span>
+        <span>Connecting Buyers & Suppliers Worldwide</span>
+    </div>
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Global<span>Trade</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="categories.html">Categories</a>
+            <a href="products.html">Products</a>
+            <a href="suppliers.html">Suppliers</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html">Login</a>
+            <a href="buyer-register.html" class="btn">Join Free</a>
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-content">
+
+                <div class="eyebrow">YOUR GLOBAL BUSINESS PARTNER</div>
+
+                <h1>
+                    Connecting Global Buyers
+                    With Trusted Suppliers
+                </h1>
+
+                <p>
+                    Discover quality products, explore suppliers,
+                    send business enquiries and expand your
+                    import-export opportunities worldwide.
+                </p>
+
+                <form class="search-box" id="homeSearchForm">
+                    <input
+                        type="text"
+                        id="homeSearch"
+                        placeholder="Search products or suppliers..."
+                        required
+                    >
+
+                    <button class="btn" type="submit">Search</button>
+                </form>
+
+                <a href="products.html" class="btn">Explore Products</a>
+
+                <a href="seller-register.html" class="btn-outline"
+                   style="background:white;margin-left:10px;">
+                    Become a Supplier
+                </a>
+
+            </div>
+        </section>
+
+        <!-- STATISTICS -->
+        <section class="stats">
+
+            <div>
+                <h2>500+</h2>
+                <p>Listed Products</p>
+            </div>
+
+            <div>
+                <h2>200+</h2>
+                <p>Registered Suppliers</p>
+            </div>
+
+            <div>
+                <h2>30+</h2>
+                <p>Countries</p>
+            </div>
+
+            <div>
+                <h2>1000+</h2>
+                <p>Business Enquiries</p>
+            </div>
+
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="section" id="categories">
+
+            <div class="section-heading">
+                <div class="eyebrow">EXPLORE MARKETPLACE</div>
+                <h2>Popular Categories</h2>
+                <p>Find products from different industries.</p>
+            </div>
+
+            <div class="grid-3">
+
+                <a href="categories.html" class="category-card">
+                    <div class="category-icon">🌾</div>
+                    <h3>Agriculture</h3>
+                    <p>Food, grains, spices and crops</p>
+                </a>
+
+                <a href="categories.html" class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Electronics</h3>
+                    <p>Devices and electronic components</p>
+                </a>
+
+                <a href="categories.html" class="category-card">
+                    <div class="category-icon">👕</div>
+                    <h3>Textiles</h3>
+                    <p>Fabrics and garments</p>
+                </a>
+
+                <a href="categories.html" class="category-card">
+                    <div class="category-icon">⚙️</div>
+                    <h3>Machinery</h3>
+                    <p>Industrial tools and equipment</p>
+                </a>
+
+                <a href="categories.html" class="category-card">
+                    <div class="category-icon">💊</div>
+                    <h3>Pharmaceuticals</h3>
+                    <p>Healthcare and medical supplies</p>
+                </a>
+
+                <a href="categories.html" class="category-card">
+                    <div class="category-icon">🪑</div>
+                    <h3>Furniture</h3>
+                    <p>Home and office products</p>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="section" style="background:#edf4f8;">
+
+            <div class="section-heading">
+                <div class="eyebrow">FEATURED COLLECTION</div>
+                <h2>Trending Products</h2>
+                <p>Explore products available in our marketplace.</p>
+            </div>
+
+            <div class="grid-3">
+
+                <div class="product-card">
+                    <div class="product-image">🌶️</div>
+                    <span class="status">Agriculture</span>
+                    <h3>Premium Indian Spices</h3>
+                    <p>Minimum order: 100 kg</p>
+                    <div class="product-bottom">
+                        <strong>₹250 / kg</strong>
+                        <a href="product-details.html" class="btn">View</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">💻</div>
+                    <span class="status">Electronics</span>
+                    <h3>Computer Accessories</h3>
+                    <p>Minimum order: 50 units</p>
+                    <div class="product-bottom">
+                        <strong>₹850 / unit</strong>
+                        <a href="product-details.html" class="btn">View</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">👕</div>
+                    <span class="status">Textiles</span>
+                    <h3>Cotton Fabric Rolls</h3>
+                    <p>Minimum order: 200 metres</p>
+                    <div class="product-bottom">
+                        <strong>₹180 / metre</strong>
+                        <a href="product-details.html" class="btn">View</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="text-align:center;margin-top:30px;">
+                <a href="products.html" class="btn">View All Products</a>
+            </div>
+
+        </section>
+
+        <!-- SUPPLIER BANNER -->
+        <section class="supplier-banner">
+
+            <div class="eyebrow">GROW YOUR BUSINESS</div>
+
+            <h2>Are You a Supplier?</h2>
+
+            <p style="margin:15px 0 25px;">
+                Showcase your products and connect with buyers worldwide.
+            </p>
+
+            <a href="seller-register.html" class="btn">
+                Register as Supplier
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h3>Global<span style="color:#08a6c8;">Trade</span></h3>
+                <p>
+                    A B2B marketplace platform connecting
+                    buyers and suppliers for global trade.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="about.html">About Us</a>
+                <a href="products.html">Products</a>
+                <a href="suppliers.html">Suppliers</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Account</h3>
+                <a href="login.html">Login</a>
+                <a href="buyer-register.html">Buyer Registration</a>
+                <a href="seller-register.html">Seller Registration</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 GlobalTrade. All Rights Reserved.
+        </div>
+
+    </footer>
+
+    <script src="js/common.js"></script>
+
+    <script>
+        document.getElementById("homeSearchForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                const searchValue =
+                    document.getElementById("homeSearch").value.trim();
+
+                if (searchValue !== "") {
+                    window.location.href =
+                        "search.html?q=" + encodeURIComponent(searchValue);
+                }
+
+            });
+    </script>
+
+</body>
+</html>

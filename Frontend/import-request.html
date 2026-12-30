@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Import Request | GlobalTrade</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main class="dashboard-layout">
+    <aside class="dashboard-sidebar">
+        <h3>Buyer Panel</h3>
+        <a href="buyer-dashboard.html">Dashboard</a>
+        <a href="products.html">Browse Products</a>
+        <a href="suppliers.html">Find Suppliers</a>
+        <a href="import-request.html" class="active">Import Request</a>
+        <a href="order-management.html">My Orders</a>
+        <a href="enquiry-inbox.html">Enquiries</a>
+    </aside>
+
+    <section class="dashboard-main">
+        <div class="dashboard-heading">
+            <div>
+                <h1>Import Request</h1>
+                <p>Tell suppliers what products you want to import.</p>
+            </div>
+        </div>
+
+        <div class="dashboard-panel">
+            <form id="importForm" class="dashboard-form">
+
+                <div>
+                    <label>Product Name *</label>
+                    <input type="text" id="importProduct" required
+                        placeholder="Enter product name">
+                </div>
+
+                <div>
+                    <label>Product Category *</label>
+                    <select id="importCategory" required>
+                        <option value="">Select category</option>
+                        <option>Agriculture</option>
+                        <option>Textiles</option>
+                        <option>Electronics</option>
+                        <option>Machinery</option>
+                        <option>Medical Supplies</option>
+                        <option>Furniture</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Required Quantity *</label>
+                    <input type="number" id="importQuantity" min="1" required>
+                </div>
+
+                <div>
+                    <label>Target Country *</label>
+                    <input type="text" id="importCountry" required
+                        placeholder="Example: India">
+                </div>
+
+                <div>
+                    <label>Expected Price (USD)</label>
+                    <input type="number" id="importPrice" min="0" step="0.01">
+                </div>
+
+                <div>
+                    <label>Delivery Time</label>
+                    <select id="importDelivery">
+                        <option value="">Select delivery time</option>
+                        <option>Within 15 Days</option>
+                        <option>Within 30 Days</option>
+                        <option>Within 60 Days</option>
+                        <option>Flexible</option>
+                    </select>
+                </div>
+
+                <div class="full-width">
+                    <label>Additional Requirements</label>
+                    <textarea id="importDescription"
+                        placeholder="Describe quality, specifications and other requirements..."></textarea>
+                </div>
+
+                <div class="full-width">
+                    <button class="dashboard-action" type="submit">
+                        Submit Import Request
+                    </button>
+                    <p id="importMessage" class="dashboard-message"></p>
+                </div>
+
+            </form>
+        </div>
+    </section>
+</main>
+
+<div id="site-footer"></div>
+<script src="js/common.js"></script>
+<script src="js/requests.js"></script>
+</body>
+</html>

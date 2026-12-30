@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyer Dashboard | GlobalTrade</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+        <h3>Buyer Panel</h3>
+        <a href="buyer-dashboard.html" class="active">Dashboard</a>
+        <a href="products.html">Browse Products</a>
+        <a href="suppliers.html">Find Suppliers</a>
+        <a href="import-request.html">Import Request</a>
+        <a href="order-management.html">My Orders</a>
+        <a href="enquiry-inbox.html">Enquiries</a>
+        <a href="profile.html">My Profile</a>
+    </aside>
+
+    <section class="dashboard-main">
+
+        <div class="dashboard-heading">
+            <div>
+                <h1>Buyer Dashboard</h1>
+                <p>Welcome to your GlobalTrade buyer account.</p>
+            </div>
+            <a href="products.html" class="dashboard-action">Explore Products</a>
+        </div>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <p>Total Enquiries</p>
+                <h2>12</h2>
+                <p>Enquiries submitted</p>
+            </div>
+
+            <div class="stat-card">
+                <p>Active Orders</p>
+                <h2>04</h2>
+                <p>Orders being processed</p>
+            </div>
+
+            <div class="stat-card">
+                <p>Saved Suppliers</p>
+                <h2>08</h2>
+                <p>Suppliers in your list</p>
+            </div>
+        </div>
+
+        <div class="dashboard-panel">
+            <h2>Recent Enquiries</h2>
+
+            <table class="dashboard-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Supplier</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Organic Spices</td>
+                        <td>Spice World Exports</td>
+                        <td>08 Dec 2026</td>
+                        <td>Pending</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cotton Fabric</td>
+                        <td>Global Textile Ltd.</td>
+                        <td>06 Dec 2026</td>
+                        <td>Responded</td>
+                    </tr>
+
+                    <tr>
+                        <td>Industrial Machinery</td>
+                        <td>Tech Machinery Co.</td>
+                        <td>04 Dec 2026</td>
+                        <td>Processing</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="dashboard-panel">
+            <h2>Quick Actions</h2>
+            <p>Discover products and connect with verified suppliers.</p>
+            <br>
+            <a href="products.html" class="dashboard-action">Browse Products</a>
+            <a href="import-request.html" class="dashboard-action">Send Import Request</a>
+        </div>
+
+    </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
